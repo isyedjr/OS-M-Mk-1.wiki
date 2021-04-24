@@ -12,3 +12,8 @@ OS-M Mk 1 is the first version of this microscope, and improvements will be made
 
 ## Current Status
 OS-M Mk 1 is nearly ready for full release. Instructions are being finalized.
+
+## Prerequisites
+In terms of hardware, an Arduino (Uno or other variants) and Raspberry Pi with a PiCamera are all required for this device to function properly. Additionally, 3 optical drives are needed. Cardboard, a hobby knife, soldering iron and hot glue are also needed for construction.
+
+In terms of software, at least Arduino IDE version 1.8.13 (download: https://www.arduino.cc/en/software) and Python 2.7 (download: https://www.python.org/download/releases/2.7/) are needed for smooth operation. These are free to install.
