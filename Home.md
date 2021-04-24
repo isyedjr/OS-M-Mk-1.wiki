@@ -1,5 +1,3 @@
-# OS-M Mk 1
-
 ## What is OS-M Mk 1?
 
 Industry-grade microscopes are expensive, and modern cheap alternatives simply don't have great imaging capabilities, functionality or both. Furthermore, the several thousand dollar price tag on these instruments makes it almost impossible for 3rd world country hospitals and students interested in microscopy to get access to microscopy. Thus, there is a need for open-source microscopy. Additionally, there is the problem of e-Waste or "throw-away culture". This has become common in society today, as consumers throw out old devices when they purchase newer models. This ends up in landfills, and the rare and toxic materials used in many electronics ends up harming the surrounding plants and animals, which eventually works its way back to people.
